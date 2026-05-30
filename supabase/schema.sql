@@ -87,6 +87,8 @@ begin
 end;
 $$;
 
+revoke execute on function public.handle_new_user() from public, anon, authenticated;
+
 drop trigger if exists on_auth_user_created on auth.users;
 create trigger on_auth_user_created
   after insert on auth.users
@@ -183,7 +185,9 @@ create table if not exists public.asset_snapshots (
 create index if not exists idx_platforms_user_id on public.platforms(user_id);
 create index if not exists idx_assets_user_status on public.assets(user_id, status);
 create index if not exists idx_assets_user_type on public.assets(user_id, type);
+create index if not exists idx_assets_platform_id on public.assets(platform_id);
 create index if not exists idx_assets_price_updated_at on public.assets(user_id, price_info_updated_at desc) where type in ('fund', 'gold');
+create index if not exists idx_price_updates_user_id on public.asset_price_updates(user_id);
 create index if not exists idx_price_updates_asset_created on public.asset_price_updates(asset_id, created_at desc);
 create index if not exists idx_qdii_quota_user_date on public.qdii_quota_records(user_id, quota_date desc);
 create index if not exists idx_qdii_quota_fund_platform on public.qdii_quota_records(user_id, fund_code, platform_name);
@@ -201,31 +205,31 @@ alter table public.asset_snapshots enable row level security;
 
 drop policy if exists "profiles are owned by users" on public.profiles;
 create policy "profiles are owned by users" on public.profiles
-  for all using (auth.uid() = user_id)
-  with check (auth.uid() = user_id);
+  for all using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
 
 drop policy if exists "platforms are owned by users" on public.platforms;
 create policy "platforms are owned by users" on public.platforms
-  for all using (auth.uid() = user_id)
-  with check (auth.uid() = user_id);
+  for all using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
 
 drop policy if exists "assets are owned by users" on public.assets;
 create policy "assets are owned by users" on public.assets
-  for all using (auth.uid() = user_id)
-  with check (auth.uid() = user_id);
+  for all using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
 
 drop policy if exists "fund details follow asset owner" on public.fund_assets;
 create policy "fund details follow asset owner" on public.fund_assets
   for all using (
     exists (
       select 1 from public.assets
-      where assets.id = fund_assets.asset_id and assets.user_id = auth.uid()
+      where assets.id = fund_assets.asset_id and assets.user_id = (select auth.uid())
     )
   )
   with check (
     exists (
       select 1 from public.assets
-      where assets.id = fund_assets.asset_id and assets.user_id = auth.uid()
+      where assets.id = fund_assets.asset_id and assets.user_id = (select auth.uid())
     )
   );
 
@@ -234,13 +238,13 @@ create policy "deposit details follow asset owner" on public.deposit_assets
   for all using (
     exists (
       select 1 from public.assets
-      where assets.id = deposit_assets.asset_id and assets.user_id = auth.uid()
+      where assets.id = deposit_assets.asset_id and assets.user_id = (select auth.uid())
     )
   )
   with check (
     exists (
       select 1 from public.assets
-      where assets.id = deposit_assets.asset_id and assets.user_id = auth.uid()
+      where assets.id = deposit_assets.asset_id and assets.user_id = (select auth.uid())
     )
   );
 
@@ -249,27 +253,27 @@ create policy "gold details follow asset owner" on public.gold_assets
   for all using (
     exists (
       select 1 from public.assets
-      where assets.id = gold_assets.asset_id and assets.user_id = auth.uid()
+      where assets.id = gold_assets.asset_id and assets.user_id = (select auth.uid())
     )
   )
   with check (
     exists (
       select 1 from public.assets
-      where assets.id = gold_assets.asset_id and assets.user_id = auth.uid()
+      where assets.id = gold_assets.asset_id and assets.user_id = (select auth.uid())
     )
   );
 
 drop policy if exists "price updates are owned by users" on public.asset_price_updates;
 create policy "price updates are owned by users" on public.asset_price_updates
-  for all using (auth.uid() = user_id)
-  with check (auth.uid() = user_id);
+  for all using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
 
 drop policy if exists "qdii quota records are owned by users" on public.qdii_quota_records;
 create policy "qdii quota records are owned by users" on public.qdii_quota_records
-  for all using (auth.uid() = user_id)
-  with check (auth.uid() = user_id);
+  for all using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
 
 drop policy if exists "snapshots are owned by users" on public.asset_snapshots;
 create policy "snapshots are owned by users" on public.asset_snapshots
-  for all using (auth.uid() = user_id)
-  with check (auth.uid() = user_id);
+  for all using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);

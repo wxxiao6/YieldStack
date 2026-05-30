@@ -72,6 +72,7 @@ function TextField({
       <input
         name={name}
         type={type}
+        required
         placeholder={placeholder}
         className="mt-1 w-full bg-transparent text-sm font-medium text-slate-800 outline-none"
       />

@@ -81,6 +81,8 @@
 3. 只能修改当前用户数据。
 4. 服务端必须校验 session。
 5. RLS policy 必须使用 `auth.uid()`。
+6. `SECURITY DEFINER` 触发器函数不得向 `public`、`anon` 或 `authenticated` 角色开放 RPC 执行权限。
+7. RLS policy 使用 `(select auth.uid())`，避免在每行重复计算当前用户。
 
 ## 8. 交互状态
 

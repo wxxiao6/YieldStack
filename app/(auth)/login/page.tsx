@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 export default async function LoginPage({
   searchParams,
 }: {
-  searchParams: Promise<{ error?: string }>;
+  searchParams: Promise<{ error?: string; notice?: string }>;
 }) {
   const params = await searchParams;
   const databaseConfigured = isSupabaseConfigured();
@@ -45,12 +45,19 @@ export default async function LoginPage({
           </div>
         ) : null}
 
+        {params.notice ? (
+          <div className="mt-5 rounded-xl border border-emerald-100 bg-emerald-50 p-3 text-sm text-emerald-700">
+            {params.notice}
+          </div>
+        ) : null}
+
         <form action={signInAction} className="mt-6 space-y-4">
           <label className="block rounded-xl border border-slate-200 bg-white px-4 py-3">
             <span className="text-xs text-slate-400">登录账号</span>
             <input
               name="email"
               type="email"
+              required
               placeholder="you@example.com"
               className="mt-1 w-full bg-transparent text-sm font-medium text-slate-800 outline-none"
             />
@@ -60,6 +67,7 @@ export default async function LoginPage({
             <input
               name="password"
               type="password"
+              required
               placeholder="请输入密码"
               className="mt-1 w-full bg-transparent text-sm font-medium text-slate-800 outline-none"
             />

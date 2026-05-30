@@ -1,7 +1,13 @@
 "use server";
 
 import { redirect } from "next/navigation";
-import { authErrorUrl } from "@/server/auth/redirects";
+import {
+  EMAIL_CONFIRMATION_NOTICE,
+  getRegistrationValidationMessage,
+  getSignInErrorMessage,
+  getSignUpErrorMessage,
+} from "@/server/auth/messages";
+import { authErrorUrl, authNoticeUrl } from "@/server/auth/redirects";
 import { createSupabaseServerClient, isSupabaseConfigured } from "@/server/db/supabase";
 
 export async function signInAction(formData: FormData) {
@@ -14,7 +20,7 @@ export async function signInAction(formData: FormData) {
   const supabase = await createSupabaseServerClient();
   const { error } = await supabase.auth.signInWithPassword({ email, password });
   if (error) {
-    redirect(authErrorUrl("/login", "登录失败，请检查账号和密码"));
+    redirect(authErrorUrl("/login", getSignInErrorMessage(error)));
   }
   const {
     data: { user },
@@ -35,7 +41,18 @@ export async function signUpAction(formData: FormData) {
 
   const email = String(formData.get("email") ?? "");
   const password = String(formData.get("password") ?? "");
+  const confirm = String(formData.get("confirm") ?? "");
   const nickname = String(formData.get("nickname") ?? "");
+  const validationMessage = getRegistrationValidationMessage({
+    email,
+    password,
+    confirm,
+    nickname,
+  });
+  if (validationMessage) {
+    redirect(authErrorUrl("/register", validationMessage));
+  }
+
   const supabase = await createSupabaseServerClient();
   const { data, error } = await supabase.auth.signUp({
     email,
@@ -45,10 +62,10 @@ export async function signUpAction(formData: FormData) {
     },
   });
   if (error) {
-    redirect(authErrorUrl("/register", "创建账号失败"));
+    redirect(authErrorUrl("/register", getSignUpErrorMessage(error)));
   }
 
-  if (data.user) {
+  if (data.user && data.session) {
     await supabase
       .from("profiles")
       .upsert({
@@ -56,6 +73,10 @@ export async function signUpAction(formData: FormData) {
         nickname,
         last_login_at: new Date().toISOString(),
       });
+  }
+
+  if (!data.session) {
+    redirect(authNoticeUrl("/login", EMAIL_CONFIRMATION_NOTICE));
   }
 
   redirect("/");
