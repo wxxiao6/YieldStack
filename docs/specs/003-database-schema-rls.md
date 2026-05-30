@@ -110,7 +110,7 @@
 
 ## 10. 验收标准
 
-1. schema 可在 Supabase SQL Editor 执行。
+1. schema 通过 `supabase/migrations/*.sql` 保存，并由 GitHub Actions 执行 `supabase db push`。
 2. 所有资产表启用 RLS。
 3. 常用查询字段有索引。
 4. 未配置 Supabase 环境变量时，应用不能展示本地 mock 资产数据。

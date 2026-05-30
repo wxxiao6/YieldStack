@@ -25,14 +25,13 @@ YieldStack 第一版需要以最低固定成本上线，同时保留登录、数
 2. 明确 Vercel + Supabase + Cloudflare 的首选部署架构。
 3. 明确环境变量、首次上线步骤、备份策略、监控口径和升级路径。
 4. 在架构文档中引用部署文档。
+5. 使用版本化 Supabase migrations 和 GitHub Actions 初始化、升级生产数据库。
 
 本次不包含：
 
 1. 修改业务代码。
-2. 新增 CI/CD 配置。
-3. 新增 Docker、云服务器或自建数据库实现。
-4. 变更 Supabase schema。
-5. 变更 UI 设计稿。
+2. 新增 Docker、云服务器或自建数据库实现。
+3. 变更 UI 设计稿。
 
 ## 5. 页面与入口
 
@@ -62,6 +61,7 @@ YieldStack 第一版需要以最低固定成本上线，同时保留登录、数
 2. 部署方案必须保留 Supabase RLS。
 3. 生产环境不得使用本地 mock、内存数据或 demo 用户作为资产数据 fallback。
 4. 生产环境变量不得提交到 Git。
+5. GitHub Actions 只能通过 `supabase db push` 应用已提交的 migration，不得在 Vercel 构建阶段修改生产数据库。
 
 ## 8. 交互状态
 
@@ -89,7 +89,9 @@ YieldStack 第一版需要以最低固定成本上线，同时保留登录、数
 4. 部署文档明确生产环境变量。
 5. 部署文档明确首次上线步骤。
 6. `docs/architecture/NEXTJS_ARCHITECTURE.md` 引用部署文档。
-7. 不修改业务代码、不新增数据库 schema。
+7. 首次 schema 保存为 `supabase/migrations/*.sql`，并纳入 Git 版本控制。
+8. `.github/workflows/deploy-database.yml` 在 `main` 分支 migration 变化时执行 `supabase db push`。
+9. Supabase CLI 配置位于 `supabase/config.toml`，不出现嵌套的 `supabase/supabase` 目录。
 
 ## 11. 测试场景
 
@@ -111,4 +113,3 @@ E2E 测试：
 2. 必须遵循 `docs/development/AI_SPEC_DRIVEN_DEVELOPMENT.md`。
 3. 部署方案不得削弱登录、数据库持久化和用户级隔离。
 4. 完成后同步更新相关 spec。
-

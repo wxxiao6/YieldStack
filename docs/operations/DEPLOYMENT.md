@@ -117,14 +117,51 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=
 ## 6. 首次上线步骤
 
 1. 创建 Supabase 项目。
-2. 在 Supabase SQL Editor 执行 `supabase/schema.sql`。
-3. 确认 Auth 邮箱登录策略、站点 URL 和回调域名。
-4. 在 Vercel 导入 Git 仓库。
-5. 在 Vercel 配置 `NEXT_PUBLIC_SUPABASE_URL` 和 `NEXT_PUBLIC_SUPABASE_ANON_KEY`。
-6. 执行首次部署。
-7. 注册测试账号，验证登录、添加资产、编辑资产、更新行情和退出登录。
-8. 绑定自定义域名。
-9. 在 Cloudflare 配置 DNS 记录，并确认 HTTPS 正常。
+2. 在 GitHub Actions 中配置 Supabase 部署变量和密钥。
+3. 将 `supabase/migrations/*.sql` 和 `.github/workflows/deploy-database.yml` 提交到 `main` 分支。
+4. 由 GitHub Actions 执行 `supabase db push`，完成数据库初始化。
+5. 在 Supabase Dashboard 确认 migration 成功，并确认业务表已经创建。
+6. 确认 Auth 邮箱登录策略、站点 URL 和回调域名。
+7. 在 Vercel 导入 Git 仓库。
+8. 在 Vercel 配置 `NEXT_PUBLIC_SUPABASE_URL` 和 `NEXT_PUBLIC_SUPABASE_ANON_KEY`。
+9. 执行首次部署。
+10. 注册测试账号，验证登录、添加资产、编辑资产、更新行情和退出登录。
+11. 绑定自定义域名。
+12. 在 Cloudflare 配置 DNS 记录，并确认 HTTPS 正常。
+
+### 6.1 GitHub Actions 数据库发布
+
+Supabase 数据库初始化和升级由 GitHub Actions 负责，不在 Vercel 构建阶段执行，也不通过运行时请求触发。
+
+仓库文件：
+
+```text
+.github/workflows/deploy-database.yml
+supabase/config.toml
+supabase/migrations/*.sql
+```
+
+GitHub Actions Secrets：
+
+```text
+SUPABASE_ACCESS_TOKEN
+SUPABASE_DB_PASSWORD
+```
+
+GitHub Actions Variable：
+
+```text
+SUPABASE_PROJECT_ID
+```
+
+每次修改数据库结构时：
+
+1. 使用 `supabase migration new <name>` 新增 migration。
+2. 本地检查 migration 内容。
+3. 提交 migration 到 Git。
+4. 合并到 `main` 后，由 GitHub Actions 执行 `supabase db push`。
+
+Vercel 只负责部署 Next.js 应用，不负责初始化或升级数据库。
 
 ## 7. 备份策略
 
@@ -194,4 +231,3 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=
 3. 使用浏览器本地存储作为资产主数据源。
 4. 为了部署而移除 RLS 或绕过服务端 session 校验。
 5. 引入 Redis、消息队列、对象存储等当前业务不需要的服务。
-
