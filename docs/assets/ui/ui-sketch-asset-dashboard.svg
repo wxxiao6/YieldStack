@@ -1,0 +1,79 @@
+<svg width="1180" height="900" viewBox="0 0 1180 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1180" height="900" fill="#F5F7F4"/>
+
+  <text x="72" y="74" fill="#1B2A23" font-family="Arial, 'PingFang SC', sans-serif" font-size="30" font-weight="700">YieldStack 首页 UI 草图</text>
+  <text x="72" y="108" fill="#607064" font-family="Arial, 'PingFang SC', sans-serif" font-size="16">分类按资产属性和投资主题；更新状态只做数据完整度提示。</text>
+
+  <rect x="70" y="140" width="430" height="700" rx="34" fill="#111A15"/>
+  <rect x="86" y="158" width="398" height="664" rx="26" fill="#FBFCFA"/>
+
+  <rect x="110" y="186" width="350" height="116" rx="18" fill="#173B2E"/>
+  <text x="132" y="220" fill="#EAF4EC" font-family="Arial, 'PingFang SC', sans-serif" font-size="17" font-weight="700">资产收益驾驶舱</text>
+  <text x="132" y="254" fill="#FFFFFF" font-family="Arial, 'PingFang SC', sans-serif" font-size="34" font-weight="700">¥ 328,420</text>
+  <text x="132" y="282" fill="#C8D8CD" font-family="Arial, 'PingFang SC', sans-serif" font-size="13">今日盈亏  +¥ 286    行情更新  8 / 12</text>
+  <rect x="332" y="202" width="106" height="34" rx="17" fill="#E7F0B8"/>
+  <text x="354" y="224" fill="#183126" font-family="Arial, 'PingFang SC', sans-serif" font-size="13" font-weight="700">更新行情</text>
+
+  <text x="110" y="340" fill="#1B2A23" font-family="Arial, 'PingFang SC', sans-serif" font-size="18" font-weight="700">行情资产</text>
+  <text x="382" y="340" fill="#637066" font-family="Arial, 'PingFang SC', sans-serif" font-size="12">基金 / 黄金</text>
+
+  <rect x="110" y="358" width="350" height="96" rx="16" fill="#FFFFFF" stroke="#DCE5DD"/>
+  <rect x="128" y="379" width="44" height="44" rx="13" fill="#EAF4EC"/>
+  <text x="140" y="407" fill="#1D6B4A" font-family="Arial, 'PingFang SC', sans-serif" font-size="17" font-weight="700">纳</text>
+  <text x="184" y="389" fill="#1B2A23" font-family="Arial, 'PingFang SC', sans-serif" font-size="16" font-weight="700">纳斯达克100</text>
+  <text x="184" y="416" fill="#D2473D" font-family="Arial, 'PingFang SC', sans-serif" font-size="18" font-weight="700">+¥ 320</text>
+  <text x="263" y="416" fill="#647168" font-family="Arial, 'PingFang SC', sans-serif" font-size="12">市值 ¥86,200</text>
+  <rect x="365" y="376" width="72" height="26" rx="13" fill="#FFF1D7"/>
+  <text x="379" y="394" fill="#8C5A00" font-family="Arial, 'PingFang SC', sans-serif" font-size="12" font-weight="700">更新 4/6</text>
+  <text x="184" y="440" fill="#7A867D" font-family="Arial, 'PingFang SC', sans-serif" font-size="12">银行、支付宝、基金平台，多代码合并</text>
+
+  <rect x="110" y="466" width="350" height="96" rx="16" fill="#FFFFFF" stroke="#DCE5DD"/>
+  <rect x="128" y="487" width="44" height="44" rx="13" fill="#FFF2C2"/>
+  <text x="140" y="515" fill="#8D6400" font-family="Arial, 'PingFang SC', sans-serif" font-size="17" font-weight="700">金</text>
+  <text x="184" y="497" fill="#1B2A23" font-family="Arial, 'PingFang SC', sans-serif" font-size="16" font-weight="700">黄金</text>
+  <text x="184" y="524" fill="#1B2A23" font-family="Arial, 'PingFang SC', sans-serif" font-size="18" font-weight="700">--</text>
+  <text x="226" y="524" fill="#647168" font-family="Arial, 'PingFang SC', sans-serif" font-size="12">待今日金价</text>
+  <rect x="365" y="484" width="72" height="26" rx="13" fill="#F8D9DA"/>
+  <text x="379" y="502" fill="#9B2C2C" font-family="Arial, 'PingFang SC', sans-serif" font-size="12" font-weight="700">更新 0/1</text>
+  <text x="184" y="548" fill="#7A867D" font-family="Arial, 'PingFang SC', sans-serif" font-size="12">仍属于黄金主题，不移动到其他分类</text>
+
+  <rect x="110" y="574" width="350" height="96" rx="16" fill="#FFFFFF" stroke="#DCE5DD"/>
+  <rect x="128" y="595" width="44" height="44" rx="13" fill="#E9F0FF"/>
+  <text x="140" y="623" fill="#31578F" font-family="Arial, 'PingFang SC', sans-serif" font-size="17" font-weight="700">基</text>
+  <text x="184" y="605" fill="#1B2A23" font-family="Arial, 'PingFang SC', sans-serif" font-size="16" font-weight="700">其他基金</text>
+  <text x="184" y="632" fill="#1F7A52" font-family="Arial, 'PingFang SC', sans-serif" font-size="18" font-weight="700">-¥ 85</text>
+  <text x="252" y="632" fill="#647168" font-family="Arial, 'PingFang SC', sans-serif" font-size="12">市值 ¥42,500</text>
+  <rect x="365" y="592" width="72" height="26" rx="13" fill="#EAF4EC"/>
+  <text x="379" y="610" fill="#1D6B4A" font-family="Arial, 'PingFang SC', sans-serif" font-size="12" font-weight="700">更新 4/5</text>
+  <text x="184" y="656" fill="#7A867D" font-family="Arial, 'PingFang SC', sans-serif" font-size="12">点击进入主题明细</text>
+
+  <text x="110" y="710" fill="#1B2A23" font-family="Arial, 'PingFang SC', sans-serif" font-size="18" font-weight="700">稳息资产</text>
+  <rect x="110" y="728" width="350" height="70" rx="16" fill="#FFFFFF" stroke="#DCE5DD"/>
+  <text x="132" y="756" fill="#1B2A23" font-family="Arial, 'PingFang SC', sans-serif" font-size="15" font-weight="700">招商银行定期  7天后到期</text>
+  <text x="132" y="781" fill="#647168" font-family="Arial, 'PingFang SC', sans-serif" font-size="12">本金 ¥50,000   预期收益 ¥312   到期本息 ¥50,312</text>
+
+  <rect x="110" y="810" width="350" height="1" fill="#E2E8E2"/>
+  <text x="132" y="834" fill="#1B2A23" font-family="Arial, 'PingFang SC', sans-serif" font-size="12" font-weight="700">首页</text>
+  <text x="223" y="834" fill="#7D8880" font-family="Arial, 'PingFang SC', sans-serif" font-size="12">资产</text>
+  <text x="314" y="834" fill="#7D8880" font-family="Arial, 'PingFang SC', sans-serif" font-size="12">额度</text>
+  <text x="405" y="834" fill="#7D8880" font-family="Arial, 'PingFang SC', sans-serif" font-size="12">统计</text>
+
+  <rect x="560" y="168" width="520" height="146" rx="24" fill="#FFFFFF" stroke="#DCE5DD"/>
+  <text x="594" y="212" fill="#1B2A23" font-family="Arial, 'PingFang SC', sans-serif" font-size="22" font-weight="700">改动 1：分类稳定</text>
+  <text x="594" y="248" fill="#4F5D53" font-family="Arial, 'PingFang SC', sans-serif" font-size="16">纳斯达克100、黄金、其他基金按主题展示。</text>
+  <text x="594" y="280" fill="#4F5D53" font-family="Arial, 'PingFang SC', sans-serif" font-size="16">不会因为今天没更新净值，就被移动到“未确认”分类。</text>
+
+  <rect x="560" y="342" width="520" height="146" rx="24" fill="#FFFFFF" stroke="#DCE5DD"/>
+  <text x="594" y="386" fill="#1B2A23" font-family="Arial, 'PingFang SC', sans-serif" font-size="22" font-weight="700">改动 2：更新只是状态</text>
+  <text x="594" y="422" fill="#4F5D53" font-family="Arial, 'PingFang SC', sans-serif" font-size="16">顶部显示总进度：今日行情更新 8 / 12。</text>
+  <text x="594" y="454" fill="#4F5D53" font-family="Arial, 'PingFang SC', sans-serif" font-size="16">主题卡右上角显示本主题进度：例如更新 4 / 6。</text>
+
+  <rect x="560" y="516" width="520" height="146" rx="24" fill="#FFFFFF" stroke="#DCE5DD"/>
+  <text x="594" y="560" fill="#1B2A23" font-family="Arial, 'PingFang SC', sans-serif" font-size="22" font-weight="700">改动 3：只有一个更新入口</text>
+  <text x="594" y="596" fill="#4F5D53" font-family="Arial, 'PingFang SC', sans-serif" font-size="16">用户从首页点击“更新行情”，进入统一更新页。</text>
+  <text x="594" y="628" fill="#4F5D53" font-family="Arial, 'PingFang SC', sans-serif" font-size="16">待更新资产可按最久未更新、主题、平台排序。</text>
+
+  <rect x="560" y="690" width="520" height="104" rx="24" fill="#173B2E"/>
+  <text x="594" y="732" fill="#FFFFFF" font-family="Arial, 'PingFang SC', sans-serif" font-size="21" font-weight="700">关键原则</text>
+  <text x="594" y="766" fill="#DDECE1" font-family="Arial, 'PingFang SC', sans-serif" font-size="16">分类回答“我持有什么”，更新状态回答“今天数据完整吗”。</text>
+</svg>

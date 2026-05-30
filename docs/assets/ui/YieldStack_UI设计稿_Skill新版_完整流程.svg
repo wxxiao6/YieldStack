@@ -1,0 +1,551 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="2960" viewBox="0 0 1900 2960">
+  <defs>
+    <filter id="phoneShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#0E1D28" flood-opacity="0.22"/>
+    </filter>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#0F2230" flood-opacity="0.1"/>
+    </filter>
+    <linearGradient id="greenHero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#04713D"/>
+      <stop offset="58%" stop-color="#0D8E51"/>
+      <stop offset="100%" stop-color="#45B36C"/>
+    </linearGradient>
+    <linearGradient id="darkHero" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#061D25"/>
+      <stop offset="62%" stop-color="#087448"/>
+      <stop offset="100%" stop-color="#16A463"/>
+    </linearGradient>
+    <linearGradient id="softBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF4F7"/>
+    </linearGradient>
+    <style>
+      .page { fill: url(#softBg); }
+      .headline { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 42px; font-weight: 800; fill: #0F1B2A; letter-spacing: 0; }
+      .brand { fill: #047C43; font-weight: 900; }
+      .sub { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 18px; fill: #657486; letter-spacing: 0; }
+      .screen-label { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 22px; font-weight: 800; fill: #101B2A; letter-spacing: 0; }
+      .frame { fill: #121417; }
+      .glass { fill: #FFFFFF; }
+      .phone-bg { fill: #FAFBFC; }
+      .status { font-family: Arial,sans-serif; font-size: 12px; font-weight: 700; fill: #111827; }
+      .h1 { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 23px; font-weight: 800; fill: #111827; letter-spacing: 0; }
+      .h2 { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 17px; font-weight: 800; fill: #111827; letter-spacing: 0; }
+      .h3 { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 14px; font-weight: 800; fill: #172033; letter-spacing: 0; }
+      .body { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 13px; fill: #253244; letter-spacing: 0; }
+      .muted { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 12px; fill: #768394; letter-spacing: 0; }
+      .tiny { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 10.5px; fill: #8A96A5; letter-spacing: 0; }
+      .white-h { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 30px; font-weight: 850; fill: #FFFFFF; letter-spacing: 0; }
+      .white-b { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 13px; fill: #FFFFFF; letter-spacing: 0; }
+      .white-m { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 12px; fill: #DFF5E8; letter-spacing: 0; }
+      .num { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 30px; font-weight: 850; fill: #FFFFFF; letter-spacing: 0; }
+      .money { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 17px; font-weight: 850; fill: #0F172A; letter-spacing: 0; }
+      .green { fill: #047C43; }
+      .blue { fill: #2F7AF8; }
+      .gold { fill: #E7A414; }
+      .red-text { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 12px; font-weight: 750; fill: #D62828; letter-spacing: 0; }
+      .green-text { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 12px; font-weight: 750; fill: #047C43; letter-spacing: 0; }
+      .blue-text { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 12px; font-weight: 750; fill: #266EF1; letter-spacing: 0; }
+      .card { fill: #FFFFFF; stroke: #E8EDF2; stroke-width: 1; }
+      .field { fill: #FFFFFF; stroke: #E3E8EE; stroke-width: 1; }
+      .pill { fill: #F1F3F5; }
+      .pill-on { fill: #047C43; }
+      .pill-text { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 12px; font-weight: 750; fill: #475569; letter-spacing: 0; }
+      .pill-on-text { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 12px; font-weight: 850; fill: #FFFFFF; letter-spacing: 0; }
+      .nav { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 10px; fill: #8A96A5; letter-spacing: 0; }
+      .nav-on { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 10px; font-weight: 850; fill: #047C43; letter-spacing: 0; }
+      .button-text { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 15px; font-weight: 850; fill: #FFFFFF; letter-spacing: 0; }
+      .outline-text { font-family: "PingFang SC","Microsoft YaHei",Arial,sans-serif; font-size: 12px; font-weight: 850; fill: #047C43; letter-spacing: 0; }
+      .line { stroke: #E6EBF0; stroke-width: 1; }
+    </style>
+  </defs>
+
+  <rect class="page" width="1900" height="2960"/>
+  <text x="610" y="72" class="headline"><tspan class="brand">YieldStack</tspan> UI Design</text>
+  <line x1="485" y1="56" x2="565" y2="56" stroke="#047C43" stroke-width="2"/>
+  <line x1="1328" y1="56" x2="1408" y2="56" stroke="#047C43" stroke-width="2"/>
+  <text x="520" y="108" class="sub">完整流程设计稿 · 登录账号 · 数据库存储 · 动态资产优先 · 基金 / 存款 / 黄金</text>
+
+  <!-- 01 Login -->
+  <g transform="translate(58,155)">
+    <text x="0" y="0" class="screen-label">01 登录</text>
+    <rect x="-10" y="24" width="380" height="790" rx="46" class="frame" filter="url(#phoneShadow)"/>
+    <rect x="0" y="34" width="360" height="770" rx="38" class="glass"/>
+    <rect x="14" y="48" width="332" height="742" rx="30" class="phone-bg"/>
+    <rect x="128" y="58" width="104" height="28" rx="14" fill="#050608"/>
+    <text x="30" y="78" class="status">9:41</text>
+    <text x="288" y="78" class="status">◖◗ ▰</text>
+    <rect x="30" y="112" width="300" height="184" rx="14" fill="url(#darkHero)" filter="url(#cardShadow)"/>
+    <text x="52" y="170" class="white-h">YieldStack</text>
+    <text x="52" y="206" class="white-b">个人资产收益台账</text>
+    <text x="52" y="242" class="white-m">登录后读取数据库资产数据</text>
+    <circle cx="286" cy="162" r="24" fill="#FFFFFF" opacity="0.17"/>
+    <path d="M275 162h22M286 151v22" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <text x="30" y="346" class="h2">欢迎回来</text>
+    <text x="30" y="370" class="muted">请登录后查看你的资产数据</text>
+    <rect x="30" y="406" width="300" height="54" rx="9" class="field"/>
+    <text x="48" y="428" class="tiny">登录账号</text>
+    <text x="48" y="449" class="body">wang@example.com</text>
+    <rect x="30" y="476" width="300" height="54" rx="9" class="field"/>
+    <text x="48" y="498" class="tiny">登录密码</text>
+    <text x="48" y="519" class="body">••••••••••</text>
+    <rect x="30" y="560" width="300" height="48" rx="9" class="green"/>
+    <text x="151" y="590" class="button-text">登录</text>
+    <rect x="30" y="634" width="300" height="66" rx="10" fill="#E8F7EE" stroke="#D4ECDD"/>
+    <circle cx="52" cy="660" r="5" class="green"/>
+    <text x="68" y="665" class="body">资产数据保存到数据库</text>
+    <text x="68" y="686" class="tiny">本地仅保存临时登录与页面状态</text>
+    <text x="105" y="748" class="muted">忘记密码</text>
+    <text x="210" y="748" class="outline-text">创建账号</text>
+  </g>
+
+  <!-- 02 Create Account -->
+  <g transform="translate(518,155)">
+    <text x="0" y="0" class="screen-label">02 创建账号</text>
+    <rect x="-10" y="24" width="380" height="790" rx="46" class="frame" filter="url(#phoneShadow)"/>
+    <rect x="0" y="34" width="360" height="770" rx="38" class="glass"/>
+    <rect x="14" y="48" width="332" height="742" rx="30" class="phone-bg"/>
+    <rect x="128" y="58" width="104" height="28" rx="14" fill="#050608"/>
+    <text x="30" y="78" class="status">9:41</text>
+    <text x="288" y="78" class="status">◖◗ ▰</text>
+    <text x="30" y="125" class="h1">创建账号</text>
+    <text x="30" y="150" class="muted">账号用于隔离和保存个人资产数据</text>
+    <rect x="30" y="190" width="300" height="54" rx="9" class="field"/>
+    <text x="48" y="212" class="tiny">昵称</text>
+    <text x="48" y="233" class="body">晓晓</text>
+    <rect x="30" y="260" width="300" height="54" rx="9" class="field"/>
+    <text x="48" y="282" class="tiny">登录账号</text>
+    <text x="48" y="303" class="body">wang@example.com</text>
+    <rect x="30" y="330" width="300" height="54" rx="9" class="field"/>
+    <text x="48" y="352" class="tiny">设置密码</text>
+    <text x="48" y="373" class="body">••••••••••</text>
+    <rect x="30" y="400" width="300" height="54" rx="9" class="field"/>
+    <text x="48" y="422" class="tiny">确认密码</text>
+    <text x="48" y="443" class="body">••••••••••</text>
+    <rect x="30" y="492" width="300" height="48" rx="9" class="green"/>
+    <text x="128" y="522" class="button-text">创建并登录</text>
+    <rect x="30" y="574" width="300" height="94" rx="12" class="card" filter="url(#cardShadow)"/>
+    <text x="50" y="607" class="h3">创建后初始化数据空间</text>
+    <text x="50" y="634" class="muted">资产、价格更新、统计结果都归属该账号。</text>
+    <text x="50" y="656" class="tiny">更换设备登录可继续查看。</text>
+    <text x="122" y="740" class="muted">已有账号？</text>
+    <text x="196" y="740" class="outline-text">去登录</text>
+  </g>
+
+  <!-- 03 Home -->
+  <g transform="translate(978,155)">
+    <text x="0" y="0" class="screen-label">03 首页</text>
+    <rect x="-10" y="24" width="380" height="790" rx="46" class="frame" filter="url(#phoneShadow)"/>
+    <rect x="0" y="34" width="360" height="770" rx="38" class="glass"/>
+    <rect x="14" y="48" width="332" height="742" rx="30" class="phone-bg"/>
+    <rect x="128" y="58" width="104" height="28" rx="14" fill="#050608"/>
+    <text x="30" y="78" class="status">9:41</text>
+    <text x="288" y="78" class="status">◖◗ ▰</text>
+    <text x="30" y="126" class="h1">YieldStack</text>
+    <text x="30" y="151" class="muted">晓晓 · 数据库已同步</text>
+    <circle cx="302" cy="132" r="17" fill="#E8F7EE"/>
+    <text x="296" y="138" class="outline-text">晓</text>
+    <rect x="30" y="178" width="300" height="134" rx="14" fill="url(#greenHero)" filter="url(#cardShadow)"/>
+    <text x="48" y="209" class="white-m">总资产（元）</text>
+    <text x="48" y="253" class="num">482,730.25</text>
+    <text x="48" y="286" class="white-b">累计收益 +28,730.25</text>
+    <path d="M210 276c16-30 25-5 42-32 13-20 23 12 38-16 12-20 23-2 34-14" fill="none" stroke="#B7F2C8" stroke-width="2"/>
+    <rect x="30" y="330" width="92" height="84" rx="12" class="card" filter="url(#cardShadow)"/>
+    <circle cx="52" cy="354" r="10" class="green"/>
+    <text x="70" y="358" class="h3">基金</text>
+    <text x="48" y="388" class="money">218,090</text>
+    <text x="48" y="407" class="red-text">+12,340</text>
+    <rect x="134" y="330" width="92" height="84" rx="12" class="card" filter="url(#cardShadow)"/>
+    <circle cx="156" cy="354" r="10" class="blue"/>
+    <text x="174" y="358" class="h3">存款</text>
+    <text x="152" y="388" class="money">198,500</text>
+    <text x="152" y="407" class="red-text">+9,850</text>
+    <rect x="238" y="330" width="92" height="84" rx="12" class="card" filter="url(#cardShadow)"/>
+    <circle cx="260" cy="354" r="10" class="gold"/>
+    <text x="278" y="358" class="h3">黄金</text>
+    <text x="256" y="388" class="money">66,139</text>
+    <text x="256" y="407" class="red-text">+6,540</text>
+    <rect x="30" y="432" width="300" height="116" rx="12" class="card" filter="url(#cardShadow)"/>
+    <text x="48" y="462" class="h2">动态资产关注</text>
+    <text x="248" y="462" class="outline-text">更新价格</text>
+    <text x="48" y="494" class="h3">易方达中证红利ETF</text>
+    <text x="48" y="516" class="tiny">净值 1.2845 · 05-28 15:00</text>
+    <text x="230" y="494" class="money">32,450</text>
+    <text x="244" y="516" class="red-text">+1.20%</text>
+    <line x1="48" y1="530" x2="312" y2="530" class="line"/>
+    <text x="48" y="542" class="h3">支付宝黄金积存</text>
+    <text x="230" y="542" class="money">32,680</text>
+    <rect x="30" y="568" width="300" height="72" rx="12" class="card" filter="url(#cardShadow)"/>
+    <text x="48" y="596" class="h2">到期提醒</text>
+    <text x="48" y="622" class="body">招商银行 · 三年定期存款</text>
+    <text x="238" y="622" class="blue-text">18天</text>
+    <rect x="30" y="700" width="300" height="52" rx="0" fill="#FFFFFF"/>
+    <text x="62" y="731" class="nav-on">首页</text>
+    <text x="132" y="731" class="nav">资产</text>
+    <text x="202" y="731" class="nav">统计</text>
+    <text x="272" y="731" class="nav">设置</text>
+  </g>
+
+  <!-- 04 Dynamic assets -->
+  <g transform="translate(1438,155)">
+    <text x="0" y="0" class="screen-label">04 动态资产</text>
+    <rect x="-10" y="24" width="380" height="790" rx="46" class="frame" filter="url(#phoneShadow)"/>
+    <rect x="0" y="34" width="360" height="770" rx="38" class="glass"/>
+    <rect x="14" y="48" width="332" height="742" rx="30" class="phone-bg"/>
+    <rect x="128" y="58" width="104" height="28" rx="14" fill="#050608"/>
+    <text x="30" y="78" class="status">9:41</text>
+    <text x="288" y="78" class="status">◖◗ ▰</text>
+    <text x="30" y="126" class="h1">动态资产</text>
+    <text x="30" y="151" class="muted">基金、黄金按价格更新时间排序</text>
+    <rect x="30" y="180" width="58" height="30" rx="15" class="pill-on"/>
+    <text x="47" y="200" class="pill-on-text">全部</text>
+    <rect x="100" y="180" width="58" height="30" rx="15" class="pill"/>
+    <text x="117" y="200" class="pill-text">基金</text>
+    <rect x="170" y="180" width="58" height="30" rx="15" class="pill"/>
+    <text x="187" y="200" class="pill-text">黄金</text>
+    <rect x="240" y="180" width="72" height="30" rx="15" class="pill"/>
+    <text x="254" y="200" class="pill-text">待更新</text>
+    <rect x="30" y="238" width="300" height="92" rx="12" class="card" filter="url(#cardShadow)"/>
+    <circle cx="58" cy="276" r="18" class="green"/>
+    <text x="90" y="262" class="h3">易方达中证红利ETF</text>
+    <text x="90" y="284" class="tiny">净值 1.2845 · 05-28 15:00</text>
+    <text x="250" y="264" class="money">32,450</text>
+    <text x="260" y="286" class="red-text">+1.20%</text>
+    <rect x="30" y="350" width="300" height="92" rx="12" class="card" filter="url(#cardShadow)"/>
+    <circle cx="58" cy="388" r="18" class="gold"/>
+    <text x="90" y="374" class="h3">支付宝黄金积存</text>
+    <text x="90" y="396" class="tiny">金价 589.21/克 · 今天</text>
+    <text x="250" y="376" class="money">32,680</text>
+    <text x="260" y="398" class="red-text">+0.42%</text>
+    <rect x="30" y="462" width="300" height="92" rx="12" class="card"/>
+    <circle cx="58" cy="500" r="18" class="green"/>
+    <text x="90" y="486" class="h3">沪深300指数基金</text>
+    <text x="90" y="508" class="tiny">价格信息更新 5天前</text>
+    <text x="250" y="488" class="money">56,780</text>
+    <text x="260" y="510" class="green-text">+0.85%</text>
+    <rect x="30" y="590" width="300" height="58" rx="12" fill="#FFF7E8" stroke="#F0D08B"/>
+    <text x="50" y="616" class="body">部分资产价格较久未更新</text>
+    <text x="50" y="636" class="tiny">建议优先更新基金净值或黄金价格</text>
+    <rect x="30" y="700" width="300" height="52" rx="0" fill="#FFFFFF"/>
+    <text x="62" y="731" class="nav">首页</text>
+    <text x="132" y="731" class="nav-on">资产</text>
+    <text x="202" y="731" class="nav">统计</text>
+    <text x="272" y="731" class="nav">设置</text>
+  </g>
+
+  <!-- row 2 -->
+  <g transform="translate(58,1035)">
+    <text x="0" y="0" class="screen-label">05 资产列表</text>
+    <rect x="-10" y="24" width="380" height="790" rx="46" class="frame" filter="url(#phoneShadow)"/>
+    <rect x="0" y="34" width="360" height="770" rx="38" class="glass"/>
+    <rect x="14" y="48" width="332" height="742" rx="30" class="phone-bg"/>
+    <rect x="128" y="58" width="104" height="28" rx="14" fill="#050608"/>
+    <text x="30" y="78" class="status">9:41</text>
+    <text x="288" y="78" class="status">◖◗ ▰</text>
+    <text x="30" y="126" class="h1">资产</text>
+    <circle cx="306" cy="124" r="18" class="green"/>
+    <path d="M298 124h16M306 116v16" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="30" y="166" width="58" height="30" rx="15" class="pill-on"/>
+    <text x="47" y="186" class="pill-on-text">全部</text>
+    <rect x="100" y="166" width="58" height="30" rx="15" class="pill"/>
+    <text x="117" y="186" class="pill-text">基金</text>
+    <rect x="170" y="166" width="58" height="30" rx="15" class="pill"/>
+    <text x="187" y="186" class="pill-text">存款</text>
+    <rect x="240" y="166" width="58" height="30" rx="15" class="pill"/>
+    <text x="257" y="186" class="pill-text">黄金</text>
+    <text x="30" y="230" class="muted">资产（12）</text>
+    <text x="250" y="230" class="muted">按更新时间</text>
+    <rect x="30" y="250" width="300" height="86" rx="12" class="card" filter="url(#cardShadow)"/>
+    <circle cx="58" cy="293" r="18" class="green"/>
+    <text x="90" y="281" class="h3">易方达中证红利ETF</text>
+    <text x="90" y="304" class="tiny">易方达基金 · 05-27 15:48</text>
+    <text x="252" y="282" class="money">32,450</text>
+    <text x="268" y="304" class="red-text">+1.20%</text>
+    <rect x="30" y="348" width="300" height="86" rx="12" class="card" filter="url(#cardShadow)"/>
+    <circle cx="58" cy="391" r="18" class="blue"/>
+    <text x="90" y="379" class="h3">招商银行｜三年定期</text>
+    <text x="90" y="402" class="tiny">2026-06-15 到期（18天后）</text>
+    <text x="252" y="380" class="money">50,000</text>
+    <text x="268" y="402" class="blue-text">2.70%</text>
+    <rect x="30" y="446" width="300" height="86" rx="12" class="card"/>
+    <circle cx="58" cy="489" r="18" class="gold"/>
+    <text x="90" y="477" class="h3">支付宝｜黄金积存</text>
+    <text x="90" y="500" class="tiny">05-27 11:32</text>
+    <text x="252" y="478" class="money">32,680</text>
+    <text x="268" y="500" class="red-text">+0.42%</text>
+    <rect x="280" y="628" width="54" height="54" rx="27" class="green" filter="url(#cardShadow)"/>
+    <path d="M296 655h22M307 644v22" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+    <rect x="30" y="700" width="300" height="52" rx="0" fill="#FFFFFF"/>
+    <text x="62" y="731" class="nav">首页</text>
+    <text x="132" y="731" class="nav-on">资产</text>
+    <text x="202" y="731" class="nav">统计</text>
+    <text x="272" y="731" class="nav">设置</text>
+  </g>
+
+  <g transform="translate(518,1035)">
+    <text x="0" y="0" class="screen-label">06 更新价格</text>
+    <rect x="-10" y="24" width="380" height="790" rx="46" class="frame" filter="url(#phoneShadow)"/>
+    <rect x="0" y="34" width="360" height="770" rx="38" class="glass"/>
+    <rect x="14" y="48" width="332" height="742" rx="30" class="phone-bg"/>
+    <rect x="128" y="58" width="104" height="28" rx="14" fill="#050608"/>
+    <text x="30" y="78" class="status">9:41</text>
+    <text x="288" y="78" class="status">◖◗ ▰</text>
+    <text x="30" y="126" class="h1">更新价格</text>
+    <text x="30" y="151" class="muted">只更新净值或金价，不改基础信息</text>
+    <text x="30" y="198" class="h2">选择资产</text>
+    <rect x="30" y="218" width="300" height="62" rx="12" class="card"/>
+    <circle cx="58" cy="249" r="18" class="green"/>
+    <text x="90" y="240" class="h3">易方达中证红利ETF</text>
+    <text x="90" y="262" class="tiny">当前净值 1.2845</text>
+    <text x="30" y="326" class="h2">价格信息</text>
+    <rect x="30" y="350" width="300" height="54" rx="9" class="field"/>
+    <text x="48" y="372" class="tiny">新的当前净值</text>
+    <text x="48" y="393" class="body">1.2912</text>
+    <rect x="30" y="420" width="140" height="54" rx="9" class="field"/>
+    <text x="48" y="442" class="tiny">价格日期</text>
+    <text x="48" y="463" class="body">2026-05-28</text>
+    <rect x="190" y="420" width="140" height="54" rx="9" class="field"/>
+    <text x="208" y="442" class="tiny">价格时间</text>
+    <text x="208" y="463" class="body">15:00</text>
+    <rect x="30" y="512" width="300" height="88" rx="12" fill="#E8F7EE" stroke="#D4ECDD"/>
+    <text x="50" y="544" class="h2">更新后预估</text>
+    <text x="50" y="570" class="body">当前市值 ¥32,619.28</text>
+    <text x="50" y="592" class="body">当前收益 -¥1,010.72 · -3.01%</text>
+    <rect x="30" y="636" width="300" height="48" rx="9" class="green"/>
+    <text x="132" y="666" class="button-text">保存价格</text>
+  </g>
+
+  <g transform="translate(978,1035)">
+    <text x="0" y="0" class="screen-label">07 添加资产</text>
+    <rect x="-10" y="24" width="380" height="790" rx="46" class="frame" filter="url(#phoneShadow)"/>
+    <rect x="0" y="34" width="360" height="770" rx="38" class="glass"/>
+    <rect x="14" y="48" width="332" height="742" rx="30" class="phone-bg"/>
+    <rect x="128" y="58" width="104" height="28" rx="14" fill="#050608"/>
+    <text x="30" y="78" class="status">9:41</text>
+    <text x="288" y="78" class="status">◖◗ ▰</text>
+    <text x="30" y="126" class="h1">添加资产</text>
+    <text x="30" y="151" class="muted">选择类型后填写对应信息</text>
+    <rect x="30" y="190" width="300" height="112" rx="14" fill="#E8F7EE" stroke="#D4ECDD" filter="url(#cardShadow)"/>
+    <circle cx="60" cy="226" r="18" class="green"/>
+    <text x="92" y="224" class="h2">基金资产</text>
+    <text x="92" y="250" class="body">记录份额、成本、当前净值</text>
+    <text x="92" y="274" class="tiny">动态资产 · 进入动态资产关注</text>
+    <text x="286" y="250" class="outline-text">选择</text>
+    <rect x="30" y="330" width="300" height="112" rx="14" class="card" filter="url(#cardShadow)"/>
+    <circle cx="60" cy="366" r="18" class="blue"/>
+    <text x="92" y="364" class="h2">银行存款</text>
+    <text x="92" y="390" class="body">记录本金、利率、起息日</text>
+    <text x="92" y="414" class="tiny">静态资产 · 只在提醒中关注</text>
+    <text x="286" y="390" class="outline-text">选择</text>
+    <rect x="30" y="470" width="300" height="112" rx="14" class="card" filter="url(#cardShadow)"/>
+    <circle cx="60" cy="506" r="18" class="gold"/>
+    <text x="92" y="504" class="h2">黄金资产</text>
+    <text x="92" y="530" class="body">记录克重、买入均价、金价</text>
+    <text x="92" y="554" class="tiny">动态资产 · 进入动态资产关注</text>
+    <text x="286" y="530" class="outline-text">选择</text>
+    <rect x="30" y="640" width="300" height="50" rx="10" class="card"/>
+    <text x="50" y="670" class="body">所有资产保存到当前登录账号</text>
+  </g>
+
+  <g transform="translate(1438,1035)">
+    <text x="0" y="0" class="screen-label">08 添加基金</text>
+    <rect x="-10" y="24" width="380" height="790" rx="46" class="frame" filter="url(#phoneShadow)"/>
+    <rect x="0" y="34" width="360" height="770" rx="38" class="glass"/>
+    <rect x="14" y="48" width="332" height="742" rx="30" class="phone-bg"/>
+    <rect x="128" y="58" width="104" height="28" rx="14" fill="#050608"/>
+    <text x="30" y="78" class="status">9:41</text>
+    <text x="288" y="78" class="status">◖◗ ▰</text>
+    <text x="30" y="126" class="h1">添加基金</text>
+    <text x="30" y="151" class="muted">保存后进入动态资产关注</text>
+    <rect x="30" y="178" width="300" height="54" rx="9" class="field"/>
+    <text x="48" y="200" class="tiny">基金名称</text>
+    <text x="48" y="221" class="body">易方达中证红利ETF</text>
+    <rect x="30" y="246" width="300" height="54" rx="9" class="field"/>
+    <text x="48" y="268" class="tiny">所属平台</text>
+    <text x="48" y="289" class="body">支付宝</text>
+    <rect x="30" y="314" width="140" height="54" rx="9" class="field"/>
+    <text x="48" y="336" class="tiny">持有份额</text>
+    <text x="48" y="357" class="body">25,260.00</text>
+    <rect x="190" y="314" width="140" height="54" rx="9" class="field"/>
+    <text x="208" y="336" class="tiny">持仓成本</text>
+    <text x="208" y="357" class="body">33,630.00</text>
+    <rect x="30" y="382" width="140" height="54" rx="9" class="field"/>
+    <text x="48" y="404" class="tiny">当前净值</text>
+    <text x="48" y="425" class="body">1.2845</text>
+    <rect x="190" y="382" width="140" height="54" rx="9" class="field"/>
+    <text x="208" y="404" class="tiny">价格日期</text>
+    <text x="208" y="425" class="body">2026-05-28</text>
+    <rect x="30" y="470" width="300" height="88" rx="12" fill="#E8F7EE" stroke="#D4ECDD"/>
+    <text x="50" y="502" class="h2">预估结果</text>
+    <text x="50" y="528" class="body">当前市值 ¥32,450.47</text>
+    <text x="50" y="550" class="body">当前收益 -¥1,179.53 · -3.51%</text>
+    <rect x="30" y="608" width="300" height="48" rx="9" class="green"/>
+    <text x="132" y="638" class="button-text">保存资产</text>
+  </g>
+
+  <!-- row 3 -->
+  <g transform="translate(58,1915)">
+    <text x="0" y="0" class="screen-label">09 添加存款</text>
+    <rect x="-10" y="24" width="380" height="790" rx="46" class="frame" filter="url(#phoneShadow)"/>
+    <rect x="0" y="34" width="360" height="770" rx="38" class="glass"/>
+    <rect x="14" y="48" width="332" height="742" rx="30" class="phone-bg"/>
+    <rect x="128" y="58" width="104" height="28" rx="14" fill="#050608"/>
+    <text x="30" y="78" class="status">9:41</text>
+    <text x="288" y="78" class="status">◖◗ ▰</text>
+    <text x="30" y="126" class="h1">添加存款</text>
+    <text x="30" y="151" class="muted">静态资产，不进入动态资产关注</text>
+    <rect x="30" y="178" width="300" height="54" rx="9" class="field"/>
+    <text x="48" y="200" class="tiny">银行 / 平台</text>
+    <text x="48" y="221" class="body">招商银行</text>
+    <rect x="30" y="246" width="300" height="54" rx="9" class="field"/>
+    <text x="48" y="268" class="tiny">存款名称</text>
+    <text x="48" y="289" class="body">三年定期存款</text>
+    <rect x="30" y="314" width="140" height="54" rx="9" class="field"/>
+    <text x="48" y="336" class="tiny">本金（元）</text>
+    <text x="48" y="357" class="body">50,000.00</text>
+    <rect x="190" y="314" width="140" height="54" rx="9" class="field"/>
+    <text x="208" y="336" class="tiny">年利率（%）</text>
+    <text x="208" y="357" class="body">2.70</text>
+    <rect x="30" y="382" width="140" height="54" rx="9" class="field"/>
+    <text x="48" y="404" class="tiny">开始日期</text>
+    <text x="48" y="425" class="body">2023-06-15</text>
+    <rect x="190" y="382" width="140" height="54" rx="9" class="field"/>
+    <text x="208" y="404" class="tiny">到期日期</text>
+    <text x="208" y="425" class="body">2026-06-15</text>
+    <rect x="30" y="470" width="300" height="88" rx="12" fill="#EEF5FF" stroke="#D6E5FF"/>
+    <text x="50" y="502" class="h2">收益预估</text>
+    <text x="50" y="528" class="body">持有天数 1,096 天</text>
+    <text x="50" y="550" class="body">到期本息合计 ¥54,452.05</text>
+    <rect x="30" y="608" width="300" height="48" rx="9" class="green"/>
+    <text x="132" y="638" class="button-text">保存资产</text>
+  </g>
+
+  <g transform="translate(518,1915)">
+    <text x="0" y="0" class="screen-label">10 添加黄金</text>
+    <rect x="-10" y="24" width="380" height="790" rx="46" class="frame" filter="url(#phoneShadow)"/>
+    <rect x="0" y="34" width="360" height="770" rx="38" class="glass"/>
+    <rect x="14" y="48" width="332" height="742" rx="30" class="phone-bg"/>
+    <rect x="128" y="58" width="104" height="28" rx="14" fill="#050608"/>
+    <text x="30" y="78" class="status">9:41</text>
+    <text x="288" y="78" class="status">◖◗ ▰</text>
+    <text x="30" y="126" class="h1">添加黄金</text>
+    <text x="30" y="151" class="muted">保存后进入动态资产关注</text>
+    <rect x="30" y="178" width="300" height="54" rx="9" class="field"/>
+    <text x="48" y="200" class="tiny">平台或存放位置</text>
+    <text x="48" y="221" class="body">支付宝</text>
+    <rect x="30" y="246" width="300" height="54" rx="9" class="field"/>
+    <text x="48" y="268" class="tiny">黄金类型</text>
+    <text x="48" y="289" class="body">黄金积存</text>
+    <rect x="30" y="314" width="140" height="54" rx="9" class="field"/>
+    <text x="48" y="336" class="tiny">持有克重</text>
+    <text x="48" y="357" class="body">56.80</text>
+    <rect x="190" y="314" width="140" height="54" rx="9" class="field"/>
+    <text x="208" y="336" class="tiny">买入均价</text>
+    <text x="208" y="357" class="body">560.10</text>
+    <rect x="30" y="382" width="140" height="54" rx="9" class="field"/>
+    <text x="48" y="404" class="tiny">当前金价</text>
+    <text x="48" y="425" class="body">575.36</text>
+    <rect x="190" y="382" width="140" height="54" rx="9" class="field"/>
+    <text x="208" y="404" class="tiny">价格日期</text>
+    <text x="208" y="425" class="body">2026-05-28</text>
+    <rect x="30" y="470" width="300" height="88" rx="12" fill="#FFF6E4" stroke="#EBD29B"/>
+    <text x="50" y="502" class="h2">预估结果</text>
+    <text x="50" y="528" class="body">当前市值 ¥32,680.45</text>
+    <text x="50" y="550" class="body">当前收益 +¥866.18 · +2.72%</text>
+    <rect x="30" y="608" width="300" height="48" rx="9" class="green"/>
+    <text x="132" y="638" class="button-text">保存资产</text>
+  </g>
+
+  <g transform="translate(978,1915)">
+    <text x="0" y="0" class="screen-label">11 统计</text>
+    <rect x="-10" y="24" width="380" height="790" rx="46" class="frame" filter="url(#phoneShadow)"/>
+    <rect x="0" y="34" width="360" height="770" rx="38" class="glass"/>
+    <rect x="14" y="48" width="332" height="742" rx="30" class="phone-bg"/>
+    <rect x="128" y="58" width="104" height="28" rx="14" fill="#050608"/>
+    <text x="30" y="78" class="status">9:41</text>
+    <text x="288" y="78" class="status">◖◗ ▰</text>
+    <text x="30" y="126" class="h1">统计</text>
+    <rect x="30" y="158" width="58" height="30" rx="15" class="pill-on"/>
+    <text x="47" y="178" class="pill-on-text">本月</text>
+    <rect x="100" y="158" width="64" height="30" rx="15" class="pill"/>
+    <text x="114" y="178" class="pill-text">近3月</text>
+    <rect x="176" y="158" width="64" height="30" rx="15" class="pill"/>
+    <text x="190" y="178" class="pill-text">近6月</text>
+    <rect x="252" y="158" width="58" height="30" rx="15" class="pill"/>
+    <text x="269" y="178" class="pill-text">今年</text>
+    <rect x="30" y="218" width="300" height="164" rx="12" class="card" filter="url(#cardShadow)"/>
+    <text x="48" y="250" class="h2">资产分布</text>
+    <circle cx="110" cy="310" r="46" fill="none" stroke="#2F7AF8" stroke-width="22"/>
+    <path d="M110 264a46 46 0 0 1 0 92" fill="none" stroke="#0E9F5D" stroke-width="22"/>
+    <path d="M78 277a46 46 0 0 1 32-13" fill="none" stroke="#E7A414" stroke-width="22"/>
+    <text x="188" y="290" class="body">基金 45.2%</text>
+    <text x="188" y="320" class="body">存款 41.1%</text>
+    <text x="188" y="350" class="body">黄金 13.7%</text>
+    <rect x="30" y="404" width="300" height="160" rx="12" class="card" filter="url(#cardShadow)"/>
+    <text x="48" y="436" class="h2">平台分布（元）</text>
+    <text x="48" y="472" class="tiny">支付宝</text>
+    <rect x="108" y="462" width="150" height="8" rx="4" class="green"/>
+    <text x="266" y="472" class="tiny">132,680</text>
+    <text x="48" y="502" class="tiny">招商银行</text>
+    <rect x="108" y="492" width="118" height="8" rx="4" class="blue"/>
+    <text x="266" y="502" class="tiny">100,000</text>
+    <text x="48" y="532" class="tiny">天天基金</text>
+    <rect x="108" y="522" width="108" height="8" rx="4" class="green"/>
+    <text x="266" y="532" class="tiny">92,450</text>
+    <rect x="30" y="586" width="300" height="102" rx="12" class="card"/>
+    <text x="48" y="618" class="h2">收益排行</text>
+    <text x="48" y="650" class="body">1 易方达中证红利ETF</text>
+    <text x="245" y="650" class="red-text">+1,254</text>
+    <text x="48" y="678" class="body">2 支付宝黄金积存</text>
+    <text x="245" y="678" class="red-text">+862</text>
+    <rect x="30" y="700" width="300" height="52" rx="0" fill="#FFFFFF"/>
+    <text x="62" y="731" class="nav">首页</text>
+    <text x="132" y="731" class="nav">资产</text>
+    <text x="202" y="731" class="nav-on">统计</text>
+    <text x="272" y="731" class="nav">设置</text>
+  </g>
+
+  <g transform="translate(1438,1915)">
+    <text x="0" y="0" class="screen-label">12 用户与数据</text>
+    <rect x="-10" y="24" width="380" height="790" rx="46" class="frame" filter="url(#phoneShadow)"/>
+    <rect x="0" y="34" width="360" height="770" rx="38" class="glass"/>
+    <rect x="14" y="48" width="332" height="742" rx="30" class="phone-bg"/>
+    <rect x="128" y="58" width="104" height="28" rx="14" fill="#050608"/>
+    <text x="30" y="78" class="status">9:41</text>
+    <text x="288" y="78" class="status">◖◗ ▰</text>
+    <text x="30" y="126" class="h1">设置</text>
+    <text x="30" y="151" class="muted">用户信息与数据管理</text>
+    <rect x="30" y="184" width="300" height="92" rx="12" class="card" filter="url(#cardShadow)"/>
+    <circle cx="70" cy="230" r="24" fill="#E8F7EE"/>
+    <text x="64" y="237" class="outline-text">晓</text>
+    <text x="112" y="218" class="h3">晓晓</text>
+    <text x="112" y="240" class="tiny">wang@example.com</text>
+    <text x="112" y="260" class="tiny">最近登录 今天 21:38</text>
+    <rect x="30" y="306" width="300" height="120" rx="12" class="card" filter="url(#cardShadow)"/>
+    <text x="48" y="338" class="h2">数据库状态</text>
+    <circle cx="54" cy="370" r="5" class="green"/>
+    <text x="70" y="375" class="body">已连接数据库</text>
+    <text x="48" y="402" class="tiny">最后同步：今天 21:38</text>
+    <text x="48" y="420" class="tiny">资产数据以数据库为准，本地仅临时缓存</text>
+    <rect x="30" y="456" width="300" height="52" rx="10" class="card"/>
+    <text x="50" y="488" class="body">导出当前账号数据</text>
+    <text x="276" y="488" class="outline-text">导出</text>
+    <rect x="30" y="522" width="300" height="52" rx="10" class="card"/>
+    <text x="50" y="554" class="body">利息计算规则</text>
+    <text x="276" y="554" class="outline-text">查看</text>
+    <rect x="30" y="588" width="300" height="52" rx="10" fill="#FFF1F1" stroke="#F1B8B8"/>
+    <text x="50" y="620" class="body">清空当前账号数据</text>
+    <text x="276" y="620" class="red-text">清空</text>
+    <rect x="30" y="668" width="300" height="48" rx="10" class="card"/>
+    <text x="148" y="698" class="red-text">退出登录</text>
+    <rect x="30" y="700" width="300" height="52" rx="0" fill="#FFFFFF"/>
+    <text x="62" y="731" class="nav">首页</text>
+    <text x="132" y="731" class="nav">资产</text>
+    <text x="202" y="731" class="nav">统计</text>
+    <text x="272" y="731" class="nav-on">设置</text>
+  </g>
+
+  <line x1="58" y1="2795" x2="1810" y2="2795" stroke="#D7E0E7"/>
+  <text x="58" y="2842" class="sub">设计说明：这版按最新 UI 设计 Skill 重做，参考你给的第一版风格；主屏更大、更清爽，使用真实手机外框、绿色金融主视觉、卡片阴影、动态资产优先和数据库账号归属提示。</text>
+</svg>
